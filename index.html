@@ -1,0 +1,2437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saint Beauty Studio - Professional Fat Freezing & Body Sculpting</title>
+    <meta name="description" content="Transform your body with our professional fat freezing packages. MASSIVE SPECIALS available! Book your consultation today.">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" as="image">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lato:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
+    
+    <style>
+        :root {
+            --primary: #d4af37;
+            --primary-light: #f4e8c1;
+            --primary-dark: #b8941f;
+            --secondary: #8b7355;
+            --dark: #2c2c2c;
+            --light: #f9f7f2;
+            --white: #ffffff;
+            --gray: #e0e0e0;
+            --gray-dark: #666666;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            --shadow-luxury: 0 8px 30px rgba(212, 175, 55, 0.15);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: var(--white);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--primary-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .section-tagline {
+            font-size: 1.2rem;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+
+        .divider {
+            width: 80px;
+            height: 3px;
+            background: var(--primary);
+            margin: 0 auto;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 8px;
+            font-family: 'Lato', sans-serif;
+            font-size: 1rem;
+            font-weight: 500;
+            text-decoration: none;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+            justify-content: center;
+        }
+
+        .btn-hero {
+            background: var(--primary);
+            color: var(--white);
+            box-shadow: var(--shadow);
+        }
+
+        .btn-hero:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-luxury);
+        }
+
+        .btn-whatsapp {
+            background: #25D366;
+            color: var(--white);
+        }
+
+        .btn-whatsapp:hover {
+            background: #128C7E;
+            transform: translateY(-2px);
+        }
+
+        .btn-xl {
+            padding: 1rem 2rem;
+            font-size: 1.2rem;
+        }
+
+        .btn-lg {
+            padding: 0.875rem 1.75rem;
+            font-size: 1.1rem;
+        }
+
+        .btn-sm {
+            padding: 0.5rem 1rem;
+            font-size: 0.9rem;
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo-img {
+            height: 40px;
+            width: auto;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-link:hover {
+            color: var(--primary);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Hamburger Menu Styles */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            width: 30px;
+            height: 24px;
+            position: relative;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .mobile-menu-btn span {
+            display: block;
+            height: 3px;
+            width: 100%;
+            background-color: var(--dark);
+            border-radius: 2px;
+            transition: var(--transition);
+        }
+
+        .mobile-menu-btn.active span:nth-child(1) {
+            transform: rotate(45deg) translate(6px, 6px);
+        }
+
+        .mobile-menu-btn.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .mobile-menu-btn.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(6px, -6px);
+        }
+
+        .mobile-menu {
+            display: none;
+            flex-direction: column;
+            gap: 1rem;
+            padding: 2rem 0;
+            border-top: 1px solid var(--gray);
+            background: var(--white);
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .mobile-nav-link {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            padding: 0.75rem 1.5rem;
+            transition: var(--transition);
+            border-bottom: 1px solid var(--gray);
+        }
+
+        .mobile-nav-link:hover {
+            color: var(--primary);
+            background-color: var(--primary-light);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -2;
+        }
+
+        .hero-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(44, 44, 44, 0.7), rgba(212, 175, 55, 0.3));
+            z-index: -1;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 0 1.5rem;
+            z-index: 1;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-special {
+            display: block;
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-top: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-offer {
+            background: rgba(255, 255, 255, 0.9);
+            color: var(--dark);
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow);
+        }
+
+        .hero-offer h3 {
+            color: var(--primary-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .hero-contact {
+            margin-top: 1.5rem;
+            font-size: 1.1rem;
+        }
+
+        /* About Section */
+        .about {
+            padding: 5rem 0;
+            background-color: var(--light);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-image {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow-luxury);
+            height: 100%;
+            display: flex;
+            align-items: center;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        .about-text h3 {
+            color: var(--primary-dark);
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        .about-text p {
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+
+        .about-benefits {
+            margin-top: 2rem;
+            padding: 1.5rem;
+            background: var(--white);
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+        }
+
+        .about-benefits h4 {
+            color: var(--primary-dark);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .about-benefits ul {
+            list-style: none;
+        }
+
+        .about-benefits li {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+            padding: 0.25rem 0;
+        }
+
+        /* Packages Section */
+        .packages {
+            padding: 5rem 0;
+            background-color: var(--white);
+        }
+
+        .price-list-images {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .price-list-image {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow-luxury);
+            transition: var(--transition);
+        }
+
+        .price-list-image:hover {
+            transform: translateY(-5px);
+        }
+
+        .price-list-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .consultation-notice {
+            text-align: center;
+            padding: 1.5rem;
+            background: var(--primary-light);
+            border-radius: 10px;
+            margin-top: 3rem;
+        }
+
+        .consultation-notice h4 {
+            color: var(--primary-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Results Section Styles */
+        .results {
+            padding: 5rem 0;
+            background-color: var(--light);
+        }
+        
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .result-card {
+            background-color: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .result-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-luxury);
+        }
+        
+        .result-images {
+            position: relative;
+            height: 300px;
+            overflow: hidden;
+        }
+        
+        .before-after-container {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            cursor: col-resize;
+        }
+        
+        .before-image, .after-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .after-image {
+            width: 50%;
+            border-right: 2px solid var(--primary);
+        }
+        
+        .result-content {
+            padding: 1.5rem;
+        }
+        
+        .result-title {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-dark);
+        }
+        
+        .result-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            color: var(--gray-dark);
+        }
+        
+        .result-testimonial {
+            font-style: italic;
+            margin-bottom: 1rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+        
+        .result-testimonial::before {
+            content: """;
+            position: absolute;
+            left: 0;
+            top: -0.5rem;
+            font-size: 2rem;
+            color: var(--primary-light);
+            font-family: serif;
+        }
+        
+        .result-stats {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .stat-item {
+            text-align: center;
+            flex: 1;
+        }
+        
+        .stat-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        .stat-label {
+            font-size: 0.8rem;
+            color: var(--gray-dark);
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .testimonial-card {
+            background-color: var(--white);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+        
+        .testimonial-card::before {
+            content: """;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            font-size: 4rem;
+            color: var(--primary-light);
+            font-family: serif;
+            line-height: 1;
+        }
+        
+        .testimonial-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        
+        .author-info h4 {
+            margin-bottom: 0.25rem;
+            color: var(--primary-dark);
+        }
+        
+        .author-info p {
+            font-size: 0.9rem;
+            color: var(--gray-dark);
+            margin: 0;
+        }
+        
+        .rating {
+            color: var(--primary);
+            margin-top: 0.5rem;
+        }
+        
+        .results-cta {
+            text-align: center;
+            margin-top: 3rem;
+            padding: 2rem;
+            background-color: var(--white);
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+        }
+
+        /* Booking Form Styles */
+        .booking-form-section {
+            padding: 5rem 0;
+            background-color: var(--white);
+        }
+
+        .booking-form-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .booking-form-image {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow-luxury);
+            height: 600px;
+        }
+
+        .booking-form-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .booking-form {
+            background: var(--light);
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+        }
+
+        .booking-form h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: var(--primary-dark);
+            text-align: center;
+        }
+
+        .booking-form p {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: var(--gray-dark);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--dark);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1px solid var(--gray);
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: var(--transition);
+            background-color: var(--white);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .form-actions {
+            margin-top: 2rem;
+        }
+
+        .btn-full {
+            width: 100%;
+        }
+
+        .booking-success {
+            display: none;
+            text-align: center;
+            padding: 2rem;
+            background: var(--primary-light);
+            border-radius: 10px;
+            margin-top: 2rem;
+        }
+
+        .booking-success i {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        /* Gallery Section */
+        .gallery {
+            padding: 5rem 0;
+            background-color: var(--light);
+        }
+
+        .gallery-filter {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .filter-btn {
+            padding: 0.5rem 1.5rem;
+            background: var(--white);
+            border: 1px solid var(--gray);
+            border-radius: 25px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: var(--primary);
+            color: var(--white);
+            border-color: var(--primary);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            cursor: pointer;
+            aspect-ratio: 1/1;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.7));
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 1.5rem;
+            color: var(--white);
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-content {
+            margin-bottom: 1rem;
+        }
+
+        .gallery-category {
+            display: inline-block;
+            background: var(--primary);
+            color: var(--white);
+            padding: 0.25rem 0.75rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .gallery-content h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .gallery-content p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .gallery-overlay i {
+            align-self: flex-end;
+            font-size: 1.5rem;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 5rem 0;
+            background-color: var(--white);
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .contact-card, .social-media, .cta-card, .process-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            margin-bottom: 2rem;
+        }
+
+        .contact-card h3, .social-media h3, .cta-card h3, .process-card h3 {
+            color: var(--primary-dark);
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-item, .social-link {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-item i, .social-link i {
+            color: var(--primary);
+            font-size: 1.2rem;
+        }
+
+        .social-link {
+            text-decoration: none;
+            color: var(--dark);
+            transition: var(--transition);
+        }
+
+        .social-link:hover {
+            color: var(--primary);
+        }
+
+        .tiktok-icon {
+            width: 24px;
+            height: 24px;
+            background: #000;
+            color: #fff;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .process-step {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .step-number {
+            background: var(--primary);
+            color: var(--white);
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+
+        /* Map Section */
+        .map-section {
+            padding: 0 0 5rem 0;
+        }
+
+        .map-container {
+            height: 450px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow-luxury);
+            margin-top: 2rem;
+        }
+
+        .map-frame {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--dark);
+            color: var(--white);
+            padding: 3rem 0 1rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-brand h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-tagline {
+            color: var(--gray);
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .footer-links h4, .footer-social h4 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .footer-links a {
+            color: var(--gray);
+            text-decoration: none;
+            margin-bottom: 0.5rem;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .social-icons a {
+            color: var(--white);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .social-icons a:hover {
+            color: var(--primary);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--gray);
+        }
+
+        /* Lightbox */
+        .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 2rem;
+            right: 2rem;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 2rem;
+            cursor: pointer;
+        }
+
+        #lightbox-image {
+            max-width: 90%;
+            max-height: 90%;
+            object-fit: contain;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .hero-title {
+                font-size: 3rem;
+            }
+            
+            .hero-special {
+                font-size: 2rem;
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .desktop-nav {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: flex;
+            }
+            
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .hero-special {
+                font-size: 1.8rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .section-header h2 {
+                font-size: 2rem;
+            }
+            
+            .results-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .booking-form-container {
+                grid-template-columns: 1fr;
+            }
+
+            .booking-form-image {
+                height: 300px;
+                order: -1;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            .map-container {
+                height: 350px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .hero-special {
+                font-size: 1.5rem;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .gallery-filter {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .map-container {
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <img src="https://i.postimg.cc/d1yW29LH/Saint-Beauty-logo.jpg" alt="Saint Beauty Studio Logo" class="logo-img">
+                    Saint Beauty Studio
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="nav-links desktop-nav">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#packages" class="nav-link">Packages</a>
+                    <a href="#results" class="nav-link">Results</a>
+                    <a href="#booking-form" class="nav-link">Booking</a>
+                    <a href="#gallery" class="nav-link">Gallery</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                    <button class="btn btn-whatsapp btn-sm" onclick="openWhatsApp()">
+                        <i data-lucide="message-circle"></i>
+                        WhatsApp
+                    </button>
+                </div>
+                
+                <!-- Mobile Menu Button - Hamburger Menu -->
+                <button class="mobile-menu-btn" aria-label="Toggle menu" onclick="toggleMobileMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="mobile-menu">
+                <a href="#home" class="mobile-nav-link" onclick="closeMobileMenu()">Home</a>
+                <a href="#about" class="mobile-nav-link" onclick="closeMobileMenu()">About</a>
+                <a href="#packages" class="mobile-nav-link" onclick="closeMobileMenu()">Packages</a>
+                <a href="#results" class="mobile-nav-link" onclick="closeMobileMenu()">Results</a>
+                <a href="#booking-form" class="mobile-nav-link" onclick="closeMobileMenu()">Booking</a>
+                <a href="#gallery" class="mobile-nav-link" onclick="closeMobileMenu()">Gallery</a>
+                <a href="#contact" class="mobile-nav-link" onclick="closeMobileMenu()">Contact</a>
+                <button class="btn btn-whatsapp" onclick="openWhatsApp()">
+                    <i data-lucide="message-circle"></i>
+                    WhatsApp Consultation
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <picture class="hero-bg">
+            <source media="(max-width: 768px)" srcset="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80">
+            <source media="(min-width: 769px)" srcset="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80">
+            <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Luxury spa environment" loading="eager">
+        </picture>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Fat Freezing Packages
+                <span class="hero-special">MASSIVE SPECIAL!!!</span>
+            </h1>
+            <p class="hero-subtitle">Transform your body with our professional body sculpting treatments</p>
+            
+            <div class="hero-offer">
+                <h3>Book Now & Get a FREE Meal Plan!</h3>
+                <p>Limited time offer - Don't miss out!</p>
+            </div>
+            
+            <button class="btn btn-hero btn-xl" onclick="scrollToBooking()">
+                <i data-lucide="message-circle"></i>
+                Book Consultation Now
+            </button>
+            <p class="hero-contact">WhatsApp us at 083 428 9152</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Saint Beauty Studio</h2>
+                <p class="section-tagline">Skin | Body | Health</p>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://i.postimg.cc/KY5qKw50/fat-freeze.jpg" alt="Modern fat freezing equipment" loading="lazy">
+                </div>
+                <div class="about-text">
+                    <h3>Professional Body Sculpting & Skincare</h3>
+                  <p>At <strong>Saint Beauty Studio</strong>, we redefine beauty through innovation, science, and self-care.</p>
+    <p>Located at Hammetts Crossing Office Park, we offer cutting-edge fat freezing technology and advanced aesthetic treatments to help you achieve your body and skin goals safely and effectively.</p>
+    <p>Our expert team combines non-invasive, high-precision equipment with personalized care to target stubborn fat, sculpt your silhouette, and rejuvenate your skin — all without surgery or downtime.</p>
+    <p>Whether you're sculpting, tightening, or rejuvenating, each treatment is designed to deliver visible, lasting results that leave you feeling confident, renewed, and unstoppable.</p>
+    <p>Welcome to your go-to aesthetic and slimming clinic for visible results and renewed confidence — because when you feel good, everything flows better.</p>
+                     <div class="about-benefits">
+      <h4>Why Choose Saint Beauty Studio?</h4>
+      <ul>
+        <li><i data-lucide="check"></i> Advanced, non-invasive technology for safe and effective results</li>
+        <li><i data-lucide="check"></i> Personalized treatment plans tailored to your body and skin goals</li>
+        <li><i data-lucide="check"></i> Experienced and passionate team of aesthetic professionals</li>
+        <li><i data-lucide="check"></i> Comfortable, luxury experience with no surgery or downtime</li>
+        <li><i data-lucide="check"></i> Visible improvements that boost your confidence and well-being</li>
+        <li><i data-lucide="check"></i> Trusted by clients for consistent care and proven results</li>
+      </ul>
+    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="packages">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Special Packages</h2>
+                <p>Choose from our discounted packages and start your transformation journey today</p>
+                <div class="divider"></div>
+            </div>
+            
+            <!-- Price List Images -->
+            <div class="price-list-images">
+                <div class="price-list-image">
+                    <img src="https://i.postimg.cc/G2dBdvtT/Whats-App-Image-2025-11-10-at-09-48-41.jpg" alt="Body Sculpting & Injections Packages Price List" loading="lazy">
+                </div>
+                <div class="price-list-image">
+                    <img src="https://i.postimg.cc/kXzBD0DG/Whats-App-Image-2025-11-10-at-09-48-39.jpg" alt="Black Friday Fat Freezing Packages Price List" loading="lazy">
+                </div>
+                <div class="price-list-image">
+                    <img src="https://i.postimg.cc/d0m1HD61/Whats-App-Image-2025-11-10-at-09-48-40.jpg" alt="Skin & Wellness Price List" loading="lazy">
+                </div>
+            </div>
+            
+            <!-- Consultation Notice -->
+            <div class="consultation-notice">
+                <h4>Important Notice</h4>
+                <p>Consultation Fee: <strong>R200</strong> (waived if treatment is booked)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results & Reviews Section -->
+    <section id="results" class="results">
+        <div class="container">
+            <div class="section-header">
+                <h2>Real Results & Reviews</h2>
+                <p>See the amazing transformations our clients have achieved with our fat freezing treatments</p>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="results-grid">
+                <!-- Result 1 -->
+                <div class="result-card">
+                    <div class="result-images">
+                        <div class="before-after-container" id="result1">
+                            <img src="https://i.postimg.cc/HW66XFCm/Whats-App-Image-2025-10-31-at-20-07-29-1.jpg" alt="Before treatment" class="before-image">
+                            <img src="https://i.postimg.cc/HW66XFCm/Whats-App-Image-2025-10-31-at-20-07-29-1.jpg" alt="After treatment" class="after-image">
+                        </div>
+                    </div>
+                    <div class="result-content">
+                        <h3 class="result-title">Abdominal Transformation</h3>
+                        <div class="result-meta">
+                            <span>4 Sessions</span>
+                            <span>8 Weeks</span>
+                        </div>
+                        <p class="result-testimonial">"I couldn't believe the results after just 4 sessions! My stubborn belly fat that wouldn't budge with diet and exercise is finally gone. The process was comfortable and the staff were amazing!"</p>
+                        <div class="result-stats">
+                            <div class="stat-item">
+                                <div class="stat-value">-5cm</div>
+                                <div class="stat-label">Waist Reduction</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">-3kg</div>
+                                <div class="stat-label">Fat Loss</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">95%</div>
+                                <div class="stat-label">Satisfaction</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Result 2 -->
+                <div class="result-card">
+                    <div class="result-images">
+                        <div class="before-after-container" id="result2">
+                            <img src="https://i.postimg.cc/wxwWFTWP/Black-and-White-Modern-Streetwear-Sport-Logo-1.png" alt="Before treatment" class="before-image">
+                            <img src="https://i.postimg.cc/wxwWFTWP/Black-and-White-Modern-Streetwear-Sport-Logo-1.png" alt="After treatment" class="after-image">
+                        </div>
+                    </div>
+                    <div class="result-content">
+                        <h3 class="result-title">Lateral Contour & Waist Sculpting</h3>
+                        <div class="result-meta">
+                            <span>4 Sessions</span>
+                            <span>8 Weeks</span>
+                        </div>
+                        <p class="result-testimonial">"The stubborn fat I had around my lower abdomen and flanks made me feel self-conscious, especially in tight clothing. Saint Beauty Studio completely smoothed my profile! I now have a noticeably flatter stomach and a firmer, more defined waistline. I love the sleek silhouette and the improved shape of my hips"</p>
+                        <div class="result-stats">
+                            <div class="stat-item">
+                                <div class="stat-value">-5cm</div>
+                                <div class="stat-label">Waist</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">-6cm</div>
+                                <div class="stat-label">Hips</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">100%</div>
+                                <div class="stat-label">Satisfaction</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                  <!-- Result 3 -->
+                <div class="result-card">
+                    <div class="result-images">
+                        <div class="before-after-container" id="result3">
+                            <img src="https://i.postimg.cc/DZ2FTw3s/Black-and-White-Modern-Streetwear-Sport-Logo.png" alt="Before treatment" class="before-image">
+                            <img src="https://i.postimg.cc/DZ2FTw3s/Black-and-White-Modern-Streetwear-Sport-Logo.png" alt="After treatment" class="after-image">
+                        </div>
+                    </div>
+                    <div class="result-content">
+                        <h3 class="result-title">Lower Back & Flank Sculpting</h3>
+                        <div class="result-meta">
+                            <span>5 Sessions</span>
+                            <span>10 Weeks</span>
+                        </div>
+                        <p class="result-testimonial">"After having my second child, I struggled with my thighs and hips. Saint Beauty Studio helped me get my confidence back! The results are natural and exactly what I wanted."</p>
+                        <div class="result-stats">
+                            <div class="stat-item">
+                                <div class="stat-value">-8cm</div>
+                                <div class="stat-label">Waist/Flank</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">-5cm</div>
+                                <div class="stat-label">Lower Back</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">100%</div>
+                                <div class="stat-label">Satisfaction</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                  <!-- Result 4 -->
+                <div class="result-card">
+                    <div class="result-images">
+                        <div class="before-after-container" id="result4">
+                            <img src="https://i.postimg.cc/vm8qRb76/B3.jpg" alt="Before treatment" class="before-image">
+                            <img src="https://i.postimg.cc/vm8qRb76/B3.jpg" alt="After treatment" class="after-image">
+                        </div>
+                    </div>
+                    <div class="result-content">
+                        <h3 class="result-title">Abdomen & Core Tightening (Male Client)</h3>
+                        <div class="result-meta">
+                            <span>6 Sessions</span>
+                            <span>12 Weeks</span>
+                        </div>
+                        <p class="result-testimonial">"I wanted to target the stubborn belly fat and improve the look of my midsection. The team at Saint Beauty Studio were excellent. I noticed a visible difference in the flatness of my stomach and overall core appearance after just a few weeks. The treatment was highly effective and exactly what I needed to boost my confidence"</p>
+                        <div class="result-stats">
+                            <div class="stat-item">
+                                <div class="stat-value">-12cm</div>
+                                <div class="stat-label">Abdomen</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">-8cm</div>
+                                <div class="stat-label">Waist</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">100%</div>
+                                <div class="stat-label">Satisfaction</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                  <!-- Result 5 -->
+                <div class="result-card">
+                    <div class="result-images">
+                        <div class="before-after-container" id="result5">
+                            <img src="https://i.postimg.cc/qq1ynftF/image.png" alt="Before treatment" class="before-image">
+                            <img src="https://i.postimg.cc/qq1ynftF/image.png" alt="After treatment" class="after-image">
+                        </div>
+                    </div>
+                    <div class="result-content">
+                        <h3 class="result-title">Abdomen & Waist Definition</h3>
+                        <div class="result-meta">
+                            <span>4 Sessions</span>
+                            <span>8 Weeks</span>
+                        </div>
+                        <p class="result-testimonial">"I was focused on losing the mommy pouch and achieving a smoother, hourglass shape. Saint Beauty Studio helped me do just that! The change in my waistline is dramatic, and my stomach looks so much flatter and tighter. I feel absolutely amazing and confident in all my clothes."</p>
+                        <div class="result-stats">
+                            <div class="stat-item">
+                                <div class="stat-value">-8cm</div>
+                                <div class="stat-label">Waist Circumference</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">-5cm</div>
+                                <div class="stat-label">Lower Abdomen</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">100%</div>
+                                <div class="stat-label">Satisfaction</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                  <!-- Result 6 -->
+                <div class="result-card">
+                    <div class="result-images">
+                        <div class="before-after-container" id="result6">
+                            <img src="https://i.postimg.cc/L4kpS9f1/image.png" alt="Before treatment" class="before-image">
+                            <img src="https://i.postimg.cc/L4kpS9f1/image.png" alt="After treatment" class="after-image">
+                        </div>
+                    </div>
+                    <div class="result-content">
+                        <h3 class="result-title">Postpartum Tummy Tightening</h3>
+                        <div class="result-meta">
+                            <span>6 Sessions</span>
+                            <span>12 Weeks</span>
+                        </div>
+                        <p class="result-testimonial">"My main goal was to tighten the loose skin and smooth out the stubborn little 'pooch' left behind after having children. The treatment at Saint Beauty Studio has made my lower abdomen look much firmer and smoother. I'm so pleased with how much better my tummy looks now, especially when wearing high-waisted jeans"</p>
+                        <div class="result-stats">
+                            <div class="stat-item">
+                                <div class="stat-value">-4cm</div>
+                                <div class="stat-label">Lower Abdomen</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">5/5</div>
+                                <div class="stat-label">Skin Firmness</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">100%</div>
+                                <div class="stat-label">Satisfaction</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                  <!-- Result 7 -->
+                <div class="result-card">
+                    <div class="result-images">
+                        <div class="before-after-container" id="result7">
+                            <img src="https://i.postimg.cc/0QRyttR1/Whats-App-Image-2025-10-31-at-20-07-29-2.jpg" alt="Before treatment" class="before-image">
+                            <img src="https://i.postimg.cc/0QRyttR1/Whats-App-Image-2025-10-31-at-20-07-29-2.jpg" alt="After treatment" class="after-image">
+                        </div>
+                    </div>
+                    <div class="result-content">
+                        <h3 class="result-title">Abdominal Sculpting & Skin Tightening</h3>
+                        <div class="result-meta">
+                            <span>1 Session (Immediate Result)</span>
+                            <span>N/A (Immediate Result)</span>
+                        </div>
+                        <p class="result-testimonial">"I am thrilled with the immediate change I saw! Not only is my abdomen significantly more sculpted and toned, but the treatment also visibly smoothed the scar from my C-section. My skin feels incredibly tight, and I love the new definition in my midsection"</p>
+                        <div class="result-stats">
+                            <div class="stat-item">
+                                <div class="stat-value">5/5</div> 
+                                <div class="stat-label">Skin Firmness</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">Yes</div>
+                                <div class="stat-label">Scar Smoothed</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">100%</div>
+                                <div class="stat-label">Satisfaction</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Result 8 -->
+                <div class="result-card">
+                    <div class="result-images">
+                        <div class="before-after-container" id="result8">
+                            <img src="https://i.postimg.cc/k46WSYQp/Whats-App-Image-2025-10-31-at-20-07-34.jpg" alt="Before treatment" class="before-image">
+                            <img src="https://i.postimg.cc/k46WSYQp/Whats-App-Image-2025-10-31-at-20-07-34.jpg" alt="After treatment" class="after-image">
+                        </div>
+                    </div>
+                    <div class="result-content">
+                        <h3 class="result-title">Double Chin Reduction</h3>
+                        <div class="result-meta">
+                            <span>2 Sessions</span>
+                            <span>4 Weeks</span>
+                        </div>
+                        <p class="result-testimonial">"I was always conscious of my double chin in photos. Just 2 sessions made such a dramatic difference! The treatment was quick and I could see results within weeks."</p>
+                        <div class="result-stats">
+                            <div class="stat-item">
+                                <div class="stat-value">-3cm</div>
+                                <div class="stat-label">Neck</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">90%</div>
+                                <div class="stat-label">Improvement</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">98%</div>
+                                <div class="stat-label">Satisfaction</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Testimonials -->
+            <div class="testimonials-section">
+                <div class="section-header">
+                    <h3>What Our Clients Say</h3>
+                    <p>Real reviews from real clients who transformed their bodies with our treatments</p>
+                </div>
+                <div class="testimonials-grid">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"I was skeptical at first, but the results speak for themselves. Lost 4 inches from my waist and finally feel comfortable in my own skin again. The staff are professional and made me feel at ease throughout the process."</p>
+                            <div class="testimonial-author">
+                                <img src="https://i.postimg.cc/vB1PYTzN/m1.jpg" alt="Sipho D." class="author-avatar">
+                                <div class="author-info">
+                                    <h4>Sipho D.</h4>
+                                    <p>4 Sessions</p>
+                                    <div class="rating">★★★★★</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"As a busy mom, I don't have time for surgery or long recovery periods. Fat freezing was the perfect solution - no downtime and amazing results. I've recommended Saint Beauty Studio to all my friends!"</p>
+                            <div class="testimonial-author">
+                                <img src="https://i.postimg.cc/HkR8GLVf/w1.jpg" alt="Thandi N." class="author-avatar">
+                                <div class="author-info">
+                                    <h4>Thandi N.</h4>
+                                    <p>3 Sessions</p>
+                                    <div class="rating">★★★★★</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"The free meal plan that came with my package was a game-changer. Combined with the fat freezing treatments, I achieved results I never thought possible. Thank you Saint Beauty Studio!"</p>
+                            <div class="testimonial-author">
+                                <img src="https://i.postimg.cc/KzLnpMf5/m2.jpg" alt="Themba R." class="author-avatar">
+                                <div class="author-info">
+                                    <h4>Themba R.</h4>
+                                    <p>5 Sessions</p>
+                                    <div class="rating">★★★★★</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Additional Testimonials -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"I tried everything to lose my love handles but nothing worked until I discovered fat freezing. After just 2 sessions, I could see a noticeable difference. Highly recommend Saint Beauty Studio!"</p>
+                            <div class="testimonial-author">
+                                <img src="https://i.postimg.cc/4yyXNz06/w2.jpg" alt="Zanele M." class="author-avatar">
+                                <div class="author-info">
+                                    <h4>Zanele M.</h4>
+                                    <p>2 Sessions</p>
+                                    <div class="rating">★★★★★</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"The staff at Saint Beauty Studio are incredibly knowledgeable and made me feel comfortable throughout the entire process. The results exceeded my expectations!"</p>
+                            <div class="testimonial-author">
+                                <img src="https://i.postimg.cc/d3gcsgrZ/w3.jpg" alt="Lerato P." class="author-avatar">
+                                <div class="author-info">
+                                    <h4>Lerato P.</h4>
+                                    <p>3 Sessions</p>
+                                    <div class="rating">★★★★★</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"I was nervous about trying fat freezing, but the consultation put all my fears to rest. The process was painless, and I'm thrilled with my results. Will definitely be back for more treatments!"</p>
+                            <div class="testimonial-author">
+                                <img src="https://i.postimg.cc/y8HY0SgM/w4.jpg" alt="Ayanda K." class="author-avatar">
+                                <div class="author-info">
+                                    <h4>Ayanda K.</h4>
+                                    <p>4 Sessions</p>
+                                    <div class="rating">★★★★★</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- CTA -->
+            <div class="results-cta">
+                <h3>Ready for Your Transformation?</h3>
+                <p>Join hundreds of satisfied clients and start your journey today</p>
+                <button class="btn btn-hero btn-lg" onclick="scrollToBooking()">
+                    <i data-lucide="message-circle"></i>
+                    Book Your Transformation
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section id="booking-form" class="booking-form-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Book Your Appointment</h2>
+                <p>Fill out the form below to schedule your consultation or treatment session</p>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="booking-form-container">
+                <div class="booking-form-image">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Professional beauty studio treatment room" loading="lazy">
+                </div>
+                
+                <form class="booking-form" id="appointmentForm">
+                    <h3>Schedule Your Visit</h3>
+                    <p>We'll get back to you within 24 hours to confirm your appointment</p>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="serviceType">Service Type *</label>
+                        <select id="serviceType" name="serviceType" required>
+                            <option value="">Select a service</option>
+                            <option value="consultation">Free Consultation</option>
+                            <option value="lemon-bottle">Lemon Bottle Injections (R2000)</option>
+                            <option value="wood-therapy">Wood Therapy (R2000)</option>
+                            <option value="lipo-laser">Lipo Laser (R1500)</option>
+                            <option value="cavitation-rf">Cavitation/RF Package (R1500)</option>
+                            <option value="glow-facial">Glow Facial (R850)</option>
+                            <option value="other">Other Service</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group" id="otherServiceGroup" style="display: none;">
+                        <label for="otherService">Please specify your service</label>
+                        <input type="text" id="otherService" name="otherService">
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="preferredDate">Preferred Date *</label>
+                            <input type="date" id="preferredDate" name="preferredDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="preferredTime">Preferred Time *</label>
+                            <input type="time" id="preferredTime" name="preferredTime" min="09:00" max="17:00" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Additional Notes</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Any specific concerns or questions you'd like us to know about?"></textarea>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-hero btn-full">
+                            <i data-lucide="calendar"></i>
+                            Book Appointment
+                        </button>
+                    </div>
+                    
+                    <div class="booking-success" id="bookingSuccess">
+                        <i data-lucide="check-circle"></i>
+                        <h3>Thank You for Your Booking!</h3>
+                        <p>We've received your appointment request and will contact you shortly to confirm your session.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Gallery</h2>
+                <p>Take a look inside Saint Beauty Studio and see the professional environment where your transformation journey begins.</p>
+                <div class="divider"></div>
+            </div>
+            
+            <!-- Gallery Grid -->
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="clinic" onclick="openLightbox('https://i.postimg.cc/XNgh1Sty/b2.jpg')">
+                    <img src="https://i.postimg.cc/XNgh1Sty/b2.jpg" alt="Relaxing Treatment Environment" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <span class="gallery-category">Clinic</span>
+                            <h3>Relaxing Treatment Environment</h3>
+                            <p>Our serene consultation room designed for your comfort</p>
+                        </div>
+                        <i data-lucide="zoom-in"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="service" onclick="openLightbox('https://i.postimg.cc/6qKk2BgK/b1.jpg')">
+                    <img src="https://i.postimg.cc/6qKk2BgK/b1.jpg" alt="Professional Consultation" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <span class="gallery-category">Service</span>
+                            <h3>Professional Consultation</h3>
+                            <p>Personalized treatment planning with our experts</p>
+                        </div>
+                        <i data-lucide="zoom-in"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="clinic" onclick="openLightbox('https://i.postimg.cc/m2st2ntc/luxury-waitiing-area.jpg')">
+                    <img src="https://i.postimg.cc/m2st2ntc/luxury-waitiing-area.jpg" alt="Luxury Waiting Area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <span class="gallery-category">Clinic</span>
+                            <h3>Luxury Waiting Area</h3>
+                            <p>Comfortable and elegant reception space</p>
+                        </div>
+                        <i data-lucide="zoom-in"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="results" onclick="openLightbox('https://i.postimg.cc/Dwf01bQn/natural-beauty-enhancement.jpg')">
+                    <img src="https://i.postimg.cc/Dwf01bQn/natural-beauty-enhancement.jpg" alt="Natural Beauty Enhancement" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <span class="gallery-category">Results</span>
+                            <h3>Natural Beauty Enhancement</h3>
+                            <p>Achieving natural-looking body contouring results</p>
+                        </div>
+                        <i data-lucide="zoom-in"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="ambiance" onclick="openLightbox('https://i.postimg.cc/wv1XXJKC/b3.jpg')">
+                    <img src="https://i.postimg.cc/wv1XXJKC/b3.jpg" alt="Ambient Lighting" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <span class="gallery-category">Ambiance</span>
+                            <h3>Ambient Lighting</h3>
+                            <p>Soothing atmosphere for ultimate relaxation</p>
+                        </div>
+                        <i data-lucide="zoom-in"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="technology" onclick="openLightbox('https://i.postimg.cc/hjmtK8nb/modern-fatv-freezing-equipment.jpg')">
+                    <img src="https://i.postimg.cc/hjmtK8nb/modern-fatv-freezing-equipment.jpg" alt="Modern Equipment" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <span class="gallery-category">Technology</span>
+                            <h3>Modern Equipment</h3>
+                            <p>State-of-the-art fat freezing technology</p>
+                        </div>
+                        <i data-lucide="zoom-in"></i>
+                    </div>
+                </div>
+
+                <!-- Additional Gallery Images -->
+                <div class="gallery-item" data-category="service" onclick="openLightbox('https://i.postimg.cc/6qsvCmf4/b4.jpg')">
+                    <img src="https://i.postimg.cc/6qsvCmf4/b4.jpg" alt="Professional Treatment" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <span class="gallery-category">Service</span>
+                            <h3>Professional Treatment</h3>
+                            <p>Expert application of fat freezing technology</p>
+                        </div>
+                        <i data-lucide="zoom-in"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="clinic" onclick="openLightbox('https://i.postimg.cc/KvpmVgCd/b5.jpg')">
+                    <img src="https://i.postimg.cc/KvpmVgCd/b5.jpg" alt="Modern Clinic Interior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <span class="gallery-category">Clinic</span>
+                            <h3>Modern Clinic Interior</h3>
+                            <p>State-of-the-art facilities for your comfort</p>
+                        </div>
+                        <i data-lucide="zoom-in"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <p>Ready to start your transformation? Contact us today to schedule your personalized consultation.</p>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <h3>Contact Information</h3>
+                        <div class="contact-item">
+                            <i data-lucide="phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>083 428 9152</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="map-pin"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>Hammetts Crossing Office Park<br>2 Selbourne Rd, Fourways, Sandton, 2191</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="message-circle"></i>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p>Quick and easy booking via WhatsApp</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-media">
+                        <h3>Follow Us</h3>
+                        <a href="https://www.instagram.com/saintbeautystudioo?igsh=MXE1eGdpZGNxd3VsdA==" target="_blank" class="social-link">
+                            <i data-lucide="instagram"></i>
+                            <div>
+                                <h4>Instagram</h4>
+                                <p>@saintbeautystudio</p>
+                            </div>
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=100077090810785" target="_blank" class="social-link">
+                            <i data-lucide="facebook"></i>
+                            <div>
+                                <h4>Facebook</h4>
+                                <p>@saintbeautystudio</p>
+                            </div>
+                        </a>
+                        <a href="https://www.tiktok.com/@saintbeautystudio?_r=1&_t=ZS-916GHwItdrx" target="_blank" class="social-link">
+                            <div class="tiktok-icon">T</div>
+                            <div>
+                                <h4>TikTok</h4>
+                                <p>@saintbeautystudio</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-cta">
+                    <div class="cta-card">
+                        <h3>Ready to Transform Your Body?</h3>
+                        <p>Don't wait! Our massive specials are for a limited time only. Book your consultation today and take the first step towards your ideal silhouette.</p>
+                        <button class="btn btn-hero btn-lg" onclick="scrollToBooking()">
+                            <i data-lucide="message-circle"></i>
+                            Book Consultation
+                        </button>
+                        <button class="btn btn-whatsapp btn-lg" onclick="openWhatsApp()">
+                            <i data-lucide="phone"></i>
+                            WhatsApp Us
+                        </button>
+                    </div>
+                    
+                    <div class="process-card">
+                        <h3>What to Expect</h3>
+                        <div class="process-step">
+                            <div class="step-number">1</div>
+                            <div>
+                                <h4>Consultation</h4>
+                                <p>Discuss your goals and assess treatment areas</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">2</div>
+                            <div>
+                                <h4>Treatment Plan</h4>
+                                <p>Customize your package based on your needs</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">3</div>
+                            <div>
+                                <h4>Transform</h4>
+                                <p>Start your journey to your ideal body shape</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Find Us</h2>
+                <p>Visit our studio at Hammetts Crossing Office Park in Fourways</p>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="map-container">
+                <iframe 
+                    class="map-frame"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3582.189861537379!2d28.01981531502931!3d-26.12882898347642!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e9573b6b6a5b3a7%3A0x8b1f3e3e3e3e3e3e!2sHammetts%20Crossing%20Office%20Park%2C%202%20Selbourne%20Rd%2C%20Fourways%2C%20Sandton%2C%202191!5e0!3m2!1sen!2sza!4v1630000000000!5m2!1sen!2sza" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Saint Beauty Studio</h3>
+                    <p class="footer-tagline">Skin | Body | Health</p>
+                    <div class="footer-contact">
+                        <div class="footer-contact-item">
+                            <i data-lucide="phone"></i>
+                            <span>083 428 9152</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i data-lucide="map-pin"></i>
+                            <span>Hammetts Crossing Office Park</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#packages">Packages</a>
+                    <a href="#results">Results</a>
+                    <a href="#booking-form">Booking</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Connect With Us</h4>
+                    <div class="social-icons">
+                        <a href="https://instagram.com/saintbeautystudio" target="_blank">
+                            <i data-lucide="instagram"></i>
+                        </a>
+                        <a href="https://facebook.com/saintbeautystudio" target="_blank">
+                            <i data-lucide="facebook"></i>
+                        </a>
+                        <a href="https://tiktok.com/@saintbeautystudio" target="_blank">
+                            <div class="tiktok-icon">T</div>
+                        </a>
+                    </div>
+                    <button class="btn btn-whatsapp" onclick="openWhatsApp()">
+                        <i data-lucide="message-circle"></i>
+                        Book Now
+                    </button>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2022 Saint Beauty Studio. All rights reserved. | Professional Body Sculpting & Skincare</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <button class="lightbox-close" onclick="closeLightbox()">
+            <i data-lucide="x"></i>
+        </button>
+        <img id="lightbox-image" src="" alt="Gallery image" onclick="event.stopPropagation()">
+    </div>
+
+    <!-- Lucide Icons - MOVED TO BOTTOM TO FIX LOADING ISSUE -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    <!-- JavaScript - FIXED VERSION -->
+    <script>
+        // Wait for the page to fully load before initializing
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('🚀 Page loaded, initializing scripts...');
+            
+            // Initialize Lucide icons - FIXED: Wait for Lucide to load
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+                console.log('✅ Lucide icons initialized');
+            } else {
+                console.error('❌ Lucide not loaded');
+            }
+            
+            // Mobile menu functionality
+            function toggleMobileMenu() {
+                const mobileMenu = document.getElementById('mobile-menu');
+                const menuBtn = document.querySelector('.mobile-menu-btn');
+                
+                if (mobileMenu.style.display === 'flex') {
+                    mobileMenu.style.display = 'none';
+                    menuBtn.classList.remove('active');
+                } else {
+                    mobileMenu.style.display = 'flex';
+                    menuBtn.classList.add('active');
+                }
+            }
+            
+            function closeMobileMenu() {
+                const mobileMenu = document.getElementById('mobile-menu');
+                const menuBtn = document.querySelector('.mobile-menu-btn');
+                
+                mobileMenu.style.display = 'none';
+                menuBtn.classList.remove('active');
+            }
+            
+            // Scroll to booking function
+            function scrollToBooking() {
+                const bookingSection = document.getElementById('booking-form');
+                if (bookingSection) {
+                    window.scrollTo({
+                        top: bookingSection.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    closeMobileMenu();
+                }
+            }
+            
+            // Toggle Other Service field
+            function toggleOtherService() {
+                const serviceType = document.getElementById('serviceType');
+                const otherServiceGroup = document.getElementById('otherServiceGroup');
+                
+                console.log('Service type changed to:', serviceType.value);
+                
+                if (serviceType.value === 'other') {
+                    otherServiceGroup.style.display = 'block';
+                } else {
+                    otherServiceGroup.style.display = 'none';
+                }
+            }
+
+            // Direct WhatsApp function for navigation button
+            function openWhatsApp() {
+                const phoneNumber = '27834289152';
+                const message = "Hi Saint Beauty Studio! I'm interested in your services and would like to book a consultation. Please send me more information.";
+                const encodedMessage = encodeURIComponent(message);
+                const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+                
+                console.log('Opening WhatsApp URL:', whatsappUrl);
+                window.open(whatsappUrl, '_blank');
+                closeMobileMenu();
+            }
+
+            // Send booking to WhatsApp with form data
+            function sendBookingToWhatsApp(bookingData) {
+                const phoneNumber = '27834289152';
+                
+                console.log('📱 SENDING TO WHATSAPP:', bookingData);
+                
+                const message = `📅 *New Booking Request* 📅
+
+👤 *Client Information:*
+• Name: ${bookingData.firstName} ${bookingData.lastName}
+• Email: ${bookingData.email}
+• Phone: ${bookingData.phone}
+
+💼 *Service Requested:*
+${bookingData.serviceType}
+
+📅 *Preferred Appointment:*
+• Date: ${bookingData.preferredDate}
+• Time: ${bookingData.preferredTime}
+
+📝 *Additional Notes:*
+${bookingData.message || 'No additional notes provided'}
+
+Please confirm this appointment.`;
+
+                const encodedMessage = encodeURIComponent(message);
+                const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+                
+                console.log('WhatsApp URL:', whatsappUrl);
+                
+                // Open WhatsApp in a new tab
+                const newWindow = window.open(whatsappUrl, '_blank');
+                
+                if (!newWindow) {
+                    alert('Popup blocked! Please allow popups for this site or manually message us at 083 428 9152');
+                }
+            }
+            
+            // Form validation function
+            function validateForm() {
+                const firstName = document.getElementById('firstName').value.trim();
+                const lastName = document.getElementById('lastName').value.trim();
+                const email = document.getElementById('email').value.trim();
+                const phone = document.getElementById('phone').value.trim();
+                const serviceType = document.getElementById('serviceType').value;
+                const preferredDate = document.getElementById('preferredDate').value;
+                const preferredTime = document.getElementById('preferredTime').value;
+                
+                // Basic validation
+                if (!firstName || !lastName || !email || !phone || !serviceType || !preferredDate || !preferredTime) {
+                    alert('Please fill in all required fields');
+                    return false;
+                }
+                
+                // Email validation
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!emailRegex.test(email)) {
+                    alert('Please enter a valid email address');
+                    return false;
+                }
+                
+                return true;
+            }
+            
+            // Before/After Slider Functionality
+            function initBeforeAfterSliders() {
+                const containers = document.querySelectorAll('.before-after-container');
+                
+                containers.forEach(container => {
+                    const afterImage = container.querySelector('.after-image');
+                    if (!afterImage) {
+                        console.log('No after image found for container');
+                        return;
+                    }
+                    
+                    let isResizing = false;
+                    
+                    container.addEventListener('mousedown', startResize);
+                    container.addEventListener('touchstart', startResize);
+                    
+                    function startResize(e) {
+                        isResizing = true;
+                        document.addEventListener('mousemove', resize);
+                        document.addEventListener('touchmove', resize);
+                        document.addEventListener('mouseup', stopResize);
+                        document.addEventListener('touchend', stopResize);
+                        e.preventDefault();
+                    }
+                    
+                    function resize(e) {
+                        if (!isResizing) return;
+                        
+                        const containerRect = container.getBoundingClientRect();
+                        let x;
+                        
+                        if (e.type === 'mousemove') {
+                            x = e.clientX - containerRect.left;
+                        } else {
+                            x = e.touches[0].clientX - containerRect.left;
+                        }
+                        
+                        if (x < 0) x = 0;
+                        if (x > containerRect.width) x = containerRect.width;
+                        
+                        const percentage = (x / containerRect.width) * 100;
+                        afterImage.style.width = percentage + '%';
+                    }
+                    
+                    function stopResize() {
+                        isResizing = false;
+                        document.removeEventListener('mousemove', resize);
+                        document.removeEventListener('touchmove', resize);
+                        document.removeEventListener('mouseup', stopResize);
+                        document.removeEventListener('touchend', stopResize);
+                    }
+                });
+            }
+            
+            // Gallery functionality
+            function filterGallery(category) {
+                const items = document.querySelectorAll('.gallery-item');
+                const buttons = document.querySelectorAll('.filter-btn');
+                
+                // Update active button
+                buttons.forEach(btn => {
+                    if (btn.textContent.toLowerCase().includes(category)) {
+                        btn.classList.add('active');
+                    } else {
+                        btn.classList.remove('active');
+                    }
+                });
+                
+                // Filter items
+                items.forEach(item => {
+                    if (category === 'all' || item.getAttribute('data-category') === category) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            }
+            
+            function openLightbox(imageSrc) {
+                const lightbox = document.getElementById('lightbox');
+                const lightboxImage = document.getElementById('lightbox-image');
+                
+                lightboxImage.src = imageSrc;
+                lightbox.style.display = 'flex';
+            }
+            
+            function closeLightbox() {
+                const lightbox = document.getElementById('lightbox');
+                lightbox.style.display = 'none';
+            }
+            
+            // Set minimum date for booking form
+            const today = new Date();
+            const minDate = today.toISOString().split('T')[0];
+            document.getElementById('preferredDate').min = minDate;
+            
+            // Form submission handler
+            const bookingForm = document.getElementById('appointmentForm');
+            if (bookingForm) {
+                console.log('📝 Booking form found, attaching event listener...');
+                
+                bookingForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    console.log('📨 Form submitted!');
+                    
+                    // Validate form first
+                    if (!validateForm()) {
+                        return;
+                    }
+                    
+                    // Get form values
+                    const firstName = document.getElementById('firstName').value;
+                    const lastName = document.getElementById('lastName').value;
+                    const email = document.getElementById('email').value;
+                    const phone = document.getElementById('phone').value;
+                    const serviceType = document.getElementById('serviceType').value;
+                    
+                    // Get service text
+                    let serviceText;
+                    if (serviceType === 'other') {
+                        serviceText = document.getElementById('otherService').value || 'Other service';
+                    } else {
+                        serviceText = document.getElementById('serviceType').options[document.getElementById('serviceType').selectedIndex].text;
+                    }
+                    
+                    const preferredDate = document.getElementById('preferredDate').value;
+                    const preferredTime = document.getElementById('preferredTime').value;
+                    const message = document.getElementById('message').value;
+
+                    // Create booking data object
+                    const bookingData = {
+                        firstName: firstName,
+                        lastName: lastName,
+                        email: email,
+                        phone: phone,
+                        serviceType: serviceText,
+                        preferredDate: preferredDate,
+                        preferredTime: preferredTime,
+                        message: message || 'No additional notes provided'
+                    };
+                    
+                    console.log('✅ Form data captured:', bookingData);
+                    
+                    // Send to WhatsApp
+                    sendBookingToWhatsApp(bookingData);
+                    
+                    // Show success message
+                    const successElement = document.getElementById('bookingSuccess');
+                    if (successElement) {
+                        successElement.style.display = 'block';
+                    }
+                    
+                });
+            } else {
+                console.error('❌ Booking form not found!');
+            }
+            
+            // Add event listener for service type change
+            const serviceTypeSelect = document.getElementById('serviceType');
+            if (serviceTypeSelect) {
+                serviceTypeSelect.addEventListener('change', toggleOtherService);
+                console.log('✅ Service type listener attached');
+            }
+            
+            // Initialize before/after sliders
+            initBeforeAfterSliders();
+            
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                        
+                        // Close mobile menu if open
+                        closeMobileMenu();
+                    }
+                });
+            });
+            
+            // Navbar scroll effect
+            window.addEventListener('scroll', function() {
+                const navbar = document.getElementById('navbar');
+                if (window.scrollY > 100) {
+                    navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+                    navbar.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.1)';
+                } else {
+                    navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+                    navbar.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
+                }
+            });
+            
+            // Make functions globally available
+            window.toggleMobileMenu = toggleMobileMenu;
+            window.closeMobileMenu = closeMobileMenu;
+            window.scrollToBooking = scrollToBooking;
+            window.openWhatsApp = openWhatsApp;
+            window.openLightbox = openLightbox;
+            window.closeLightbox = closeLightbox;
+            window.filterGallery = filterGallery;
+            
+            console.log('✅ All scripts initialized successfully');
+        });
+
+        // Add error handling for uncaught errors
+        window.addEventListener('error', function(e) {
+            console.error('❌ JavaScript Error:', e.error);
+        });
+    </script>
+</body>
+</html>
